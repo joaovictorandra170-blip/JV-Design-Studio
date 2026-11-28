@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101014;
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px 8%;
+    background: #18171e;
+    border-bottom: 1px solid #30273e;
+}
+
+.marca {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.marca span {
+    color: #b48aff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #dddddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #b48aff;
+}
+
+header {
+    padding: 100px 8%;
+    background: radial-gradient(
+        ellipse at 95% 20%,
+        #51228b,
+        transparent 65%
+    ), #14121d;
+}
+
+.subtitulo {
+    color: #c4a5ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+header h1 {
+    font-size: clamp(36px, 5vw, 65px);
+    max-width: 850px;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+header h1 span,
+section h2 span {
+    color: #b48aff;
+}
+
+header p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #bbb7c7;
+    line-height: 1.7;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.botao,
+.card button {
+    display: inline-block;
+    background: #8345e8;
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover,
+.card button:hover {
+    background: #a855f7;
+    transform: translateY(-3px);
+}
+
+.secundario {
+    background: transparent;
+    border: 1px solid #65517d;
+}
+
+.indicadores {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 25px;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 1px solid #30273e;
+}
+
+.indicadores strong {
+    color: #b48aff;
+    font-size: 32px;
+}
+
+.indicadores p {
+    color: #aaaaaa;
+    margin-top: 8px;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+section p {
+    color: #bbb7c7;
+    line-height: 1.7;
+}
+
+#catalogo {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(240px, 1fr)
+    );
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: #1c1a25;
+    border: 1px solid #342a45;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a778ff;
+    box-shadow: 0 10px 30px #00000050;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin: 20px 18px 10px;
+}
+
+.card p {
+    font-size: 15px;
+    margin: 0 18px 15px;
+}
+
+.card .preco {
+    color: #c4a5ff;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.card button {
+    margin: 5px 18px 20px;
+}
+
+#sobre {
+    background: #191622;
+}
+
+#sobre p {
+    max-width: 850px;
+    margin-top: 15px;
+}
+
+#contato {
+    background: linear-gradient(
+        135deg, #30164e, #191322
+    );
+    text-align: center;
+}
+
+#contato .botao {
+    margin-top: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #101014;
+}
+
+footer p {
+    color: #9690a1;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+dialog {
+    position: fixed;
+    margin: auto;
+    background: #211b2d;
+    color: white;
+    border: 1px solid #8054b4;
+    border-radius: 15px;
+    padding: 30px;
+    width: 90%;
+    max-width: 450px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+dialog h2 {
+    margin-bottom: 20px;
+}
+
+dialog p {
+    color: #cccccc;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+#modal-preco {
+    color: #c4a5ff;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header {
+        padding: 65px 6%;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    #catalogo {
+        grid-template-columns: 1fr;
+    }
+}
